@@ -1,0 +1,20 @@
+{
+  "name": "ragflow-support-console",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Full-stack RAG support console with SSE, function tools, guardrails, HITL review, and workflow metrics.",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @ragflow/api",
+    "dev:web": "npm run dev --workspace @ragflow/web",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspace @ragflow/api",
+    "lint": "npm run lint --workspaces"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
